@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2147,
+							"texid": 0
+						}
+					],
 					"name": "HM_BODY",
 					"polys": 2147,
 					"verts": 1104
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1581,
+							"texid": 0
+						}
+					],
 					"name": "HM_HAIR",
 					"polys": 1581,
 					"verts": 864
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1912,
+							"texid": 0
+						}
+					],
 					"name": "HM_HEAD",
 					"polys": 1912,
 					"verts": 962
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1335,
+							"texid": 0
+						}
+					],
 					"name": "HM_LEGS",
 					"polys": 1335,
 					"verts": 713

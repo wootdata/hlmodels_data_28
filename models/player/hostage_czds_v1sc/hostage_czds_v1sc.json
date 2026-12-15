@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1008,
+							"texid": 0
+						}
+					],
 					"name": "worker-pilot",
 					"polys": 1008,
 					"verts": 513
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 302,
+							"texid": 1
+						}
+					],
 					"name": "worker-head1",
 					"polys": 302,
 					"verts": 157

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 4044,
+							"texid": 0
+						}
+					],
 					"name": "renamon_body1",
 					"polys": 4044,
 					"verts": 2033
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1050,
+							"texid": 0
+						}
+					],
 					"name": "renamon_legs1",
 					"polys": 1050,
 					"verts": 539
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 36,
+							"texid": 1
+						}
+					],
 					"name": "bandas",
 					"polys": 36,
 					"verts": 34
@@ -55,6 +73,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 20,
+							"texid": 2
+						}, 
+						{
+							"polys": 150,
+							"texid": 3
+						}
+					],
 					"name": "ante1",
 					"polys": 170,
 					"verts": 102
@@ -65,6 +93,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1066,
+							"texid": 4
+						}
+					],
 					"name": "hair",
 					"polys": 1066,
 					"verts": 499
@@ -75,6 +109,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 541,
+							"texid": 5
+						}
+					],
 					"name": "tail",
 					"polys": 541,
 					"verts": 282

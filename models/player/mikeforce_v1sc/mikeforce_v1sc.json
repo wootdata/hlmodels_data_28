@@ -25,6 +25,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 42,
+							"texid": 0
+						}, 
+						{
+							"polys": 456,
+							"texid": 1
+						}, 
+						{
+							"polys": 4,
+							"texid": 2
+						}, 
+						{
+							"polys": 223,
+							"texid": 3
+						}, 
+						{
+							"polys": 392,
+							"texid": 4
+						}, 
+						{
+							"polys": 84,
+							"texid": 5
+						}, 
+						{
+							"polys": 287,
+							"texid": 6
+						}, 
+						{
+							"polys": 92,
+							"texid": 7
+						}, 
+						{
+							"polys": 606,
+							"texid": 8
+						}
+					],
 					"name": "mikeforce_legs_reference",
 					"polys": 2186,
 					"verts": 1081
@@ -35,6 +73,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1281,
+							"texid": 9
+						}, 
+						{
+							"polys": 226,
+							"texid": 10
+						}, 
+						{
+							"polys": 201,
+							"texid": 11
+						}, 
+						{
+							"polys": 310,
+							"texid": 12
+						}
+					],
 					"name": "mikeforce_body_reference",
 					"polys": 2018,
 					"verts": 1208

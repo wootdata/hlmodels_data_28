@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 196,
+							"texid": 0
+						}, 
+						{
+							"polys": 664,
+							"texid": 1
+						}, 
+						{
+							"polys": 2454,
+							"texid": 2
+						}
+					],
 					"name": "2",
 					"polys": 3314,
 					"verts": 1718
@@ -35,6 +49,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 440,
+							"texid": 1
+						}, 
+						{
+							"polys": 1190,
+							"texid": 3
+						}
+					],
 					"name": "3",
 					"polys": 1630,
 					"verts": 846
@@ -45,6 +69,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3370,
+							"texid": 1
+						}
+					],
 					"name": "4",
 					"polys": 3370,
 					"verts": 1858
@@ -55,6 +85,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 924,
+							"texid": 1
+						}, 
+						{
+							"polys": 2435,
+							"texid": 4
+						}
+					],
 					"name": "5",
 					"polys": 3359,
 					"verts": 1845
@@ -65,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 774,
+							"texid": 1
+						}
+					],
 					"name": "6",
 					"polys": 774,
 					"verts": 460
@@ -75,6 +121,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1181,
+							"texid": 4
+						}
+					],
 					"name": "8",
 					"polys": 1181,
 					"verts": 648
@@ -85,6 +137,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1183,
+							"texid": 5
+						}
+					],
 					"name": "9",
 					"polys": 1183,
 					"verts": 658
@@ -95,6 +153,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 118,
+							"texid": 6
+						}, 
+						{
+							"polys": 448,
+							"texid": 7
+						}
+					],
 					"name": "10",
 					"polys": 566,
 					"verts": 335
@@ -105,6 +173,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1700,
+							"texid": 8
+						}
+					],
 					"name": "11",
 					"polys": 1700,
 					"verts": 943

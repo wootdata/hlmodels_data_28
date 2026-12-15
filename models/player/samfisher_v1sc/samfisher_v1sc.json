@@ -25,6 +25,48 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1694,
+							"texid": 0
+						}, 
+						{
+							"polys": 263,
+							"texid": 1
+						}, 
+						{
+							"polys": 26,
+							"texid": 2
+						}, 
+						{
+							"polys": 108,
+							"texid": 3
+						}, 
+						{
+							"polys": 362,
+							"texid": 4
+						}, 
+						{
+							"polys": 56,
+							"texid": 5
+						}, 
+						{
+							"polys": 12,
+							"texid": 6
+						}, 
+						{
+							"polys": 12,
+							"texid": 7
+						}, 
+						{
+							"polys": 144,
+							"texid": 8
+						}, 
+						{
+							"polys": 601,
+							"texid": 9
+						}
+					],
 					"name": "sam",
 					"polys": 3278,
 					"verts": 1803

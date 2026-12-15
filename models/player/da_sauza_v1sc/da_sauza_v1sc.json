@@ -25,6 +25,48 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 536,
+							"texid": 0
+						}, 
+						{
+							"polys": 1672,
+							"texid": 1
+						}, 
+						{
+							"polys": 470,
+							"texid": 2
+						}, 
+						{
+							"polys": 302,
+							"texid": 3
+						}, 
+						{
+							"polys": 367,
+							"texid": 4
+						}, 
+						{
+							"polys": 420,
+							"texid": 5
+						}, 
+						{
+							"polys": 40,
+							"texid": 6
+						}, 
+						{
+							"polys": 16,
+							"texid": 7
+						}, 
+						{
+							"polys": 38,
+							"texid": 8
+						}, 
+						{
+							"polys": 18,
+							"texid": 9
+						}
+					],
 					"name": "sauza",
 					"polys": 3879,
 					"verts": 1595

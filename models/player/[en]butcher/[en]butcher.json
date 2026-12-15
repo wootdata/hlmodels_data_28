@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 641,
+							"texid": 0
+						}, 
+						{
+							"polys": 74,
+							"texid": 1
+						}
+					],
 					"name": "../dmatch/butcher/russnip",
 					"polys": 715,
 					"verts": 379

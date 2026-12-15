@@ -4,6 +4,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 80,
+							"texid": 0
+						}
+					],
 					"name": "soccer",
 					"polys": 80,
 					"verts": 42

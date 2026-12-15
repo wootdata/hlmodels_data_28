@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2044,
+							"texid": 0
+						}
+					],
 					"name": "Kazami.Pies",
 					"polys": 2044,
 					"verts": 1036
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1012,
+							"texid": 1
+						}
+					],
 					"name": "Kazami.Cara",
 					"polys": 1012,
 					"verts": 526
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1914,
+							"texid": 2
+						}
+					],
 					"name": "Kazami.Pelo",
 					"polys": 1914,
 					"verts": 973
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3262,
+							"texid": 0
+						}
+					],
 					"name": "Kazami.Brazos",
 					"polys": 3262,
 					"verts": 1637
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2356,
+							"texid": 0
+						}
+					],
 					"name": "Kazami.Cuerpo",
 					"polys": 2356,
 					"verts": 1267
@@ -75,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3557,
+							"texid": 0
+						}
+					],
 					"name": "Kazami.Cuerpo2",
 					"polys": 3557,
 					"verts": 1849

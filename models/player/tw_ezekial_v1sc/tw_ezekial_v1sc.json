@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 392,
+							"texid": 0
+						}, 
+						{
+							"polys": 440,
+							"texid": 1
+						}
+					],
 					"name": "zeke_ref",
 					"polys": 832,
 					"verts": 424

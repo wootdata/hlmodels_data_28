@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1615,
+							"texid": 0
+						}
+					],
 					"name": "smokev",
 					"polys": 1615,
 					"verts": 822

@@ -25,6 +25,52 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 776,
+							"texid": 0
+						}, 
+						{
+							"polys": 675,
+							"texid": 1
+						}, 
+						{
+							"polys": 20,
+							"texid": 2
+						}, 
+						{
+							"polys": 70,
+							"texid": 3
+						}, 
+						{
+							"polys": 32,
+							"texid": 4
+						}, 
+						{
+							"polys": 1004,
+							"texid": 5
+						}, 
+						{
+							"polys": 20,
+							"texid": 6
+						}, 
+						{
+							"polys": 735,
+							"texid": 7
+						}, 
+						{
+							"polys": 196,
+							"texid": 8
+						}, 
+						{
+							"polys": 134,
+							"texid": 9
+						}, 
+						{
+							"polys": 12,
+							"texid": 10
+						}
+					],
 					"name": "lol",
 					"polys": 3674,
 					"verts": 1956

@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1124,
+							"texid": 0
+						}, 
+						{
+							"polys": 1188,
+							"texid": 1
+						}, 
+						{
+							"polys": 320,
+							"texid": 2
+						}
+					],
 					"name": "torso",
 					"polys": 2632,
 					"verts": 1384
@@ -30,6 +44,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1679,
+							"texid": 3
+						}
+					],
 					"name": "legs",
 					"polys": 1679,
 					"verts": 882
@@ -40,6 +60,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1451,
+							"texid": 4
+						}
+					],
 					"name": "misc",
 					"polys": 1451,
 					"verts": 820
@@ -50,6 +76,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 4,
+							"texid": 5
+						}, 
+						{
+							"polys": 76,
+							"texid": 6
+						}, 
+						{
+							"polys": 988,
+							"texid": 7
+						}, 
+						{
+							"polys": 240,
+							"texid": 8
+						}, 
+						{
+							"polys": 213,
+							"texid": 9
+						}, 
+						{
+							"polys": 164,
+							"texid": 10
+						}, 
+						{
+							"polys": 11,
+							"texid": 11
+						}
+					],
 					"name": "tc_hecu_head_cmdr_bs",
 					"polys": 1696,
 					"verts": 922
@@ -60,6 +116,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 12,
+							"texid": 12
+						}, 
+						{
+							"polys": 2,
+							"texid": 13
+						}
+					],
 					"name": "tc_hecu_pcv_bs",
 					"polys": 14,
 					"verts": 12
@@ -70,6 +136,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 38,
+							"texid": 14
+						}, 
+						{
+							"polys": 10,
+							"texid": 15
+						}, 
+						{
+							"polys": 53,
+							"texid": 6
+						}
+					],
 					"name": "tc_hecu_body_bs",
 					"polys": 101,
 					"verts": 71
@@ -80,6 +160,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 560,
+							"texid": 16
+						}, 
+						{
+							"polys": 8,
+							"texid": 17
+						}
+					],
 					"name": "watch",
 					"polys": 568,
 					"verts": 203
@@ -90,6 +180,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 140,
+							"texid": 4
+						}
+					],
 					"name": "piece",
 					"polys": 140,
 					"verts": 94

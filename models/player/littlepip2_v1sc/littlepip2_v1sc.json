@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2425,
+							"texid": 0
+						}, 
+						{
+							"polys": 260,
+							"texid": 4
+						}, 
+						{
+							"polys": 119,
+							"texid": 2
+						}
+					],
 					"name": "twi",
 					"polys": 2804,
 					"verts": 1554
@@ -35,6 +49,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1740,
+							"texid": 0
+						}, 
+						{
+							"polys": 206,
+							"texid": 1
+						}, 
+						{
+							"polys": 260,
+							"texid": 3
+						}
+					],
 					"name": "twi2",
 					"polys": 2206,
 					"verts": 1151
@@ -45,6 +73,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 224,
+							"texid": 5
+						}, 
+						{
+							"polys": 12,
+							"texid": 0
+						}, 
+						{
+							"polys": 20,
+							"texid": 6
+						}
+					],
 					"name": "spark_pip",
 					"polys": 256,
 					"verts": 136

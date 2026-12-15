@@ -4,6 +4,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2460,
+							"texid": 0
+						}
+					],
 					"name": "mgf_karen_kujo_karen_head",
 					"polys": 2460,
 					"verts": 1276
@@ -14,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3704,
+							"texid": 0
+						}
+					],
 					"name": "mgf_karen_kujo_karen_upper",
 					"polys": 3704,
 					"verts": 1885
@@ -24,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 418,
+							"texid": 0
+						}
+					],
 					"name": "mgf_karen_kujo_karen_skirt",
 					"polys": 418,
 					"verts": 233
@@ -34,6 +52,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 546,
+							"texid": 0
+						}
+					],
 					"name": "mgf_karen_kujo_karen_shirt",
 					"polys": 546,
 					"verts": 311
@@ -44,6 +68,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2070,
+							"texid": 0
+						}
+					],
 					"name": "mgf_karen_kujo_karen_legs",
 					"polys": 2070,
 					"verts": 1091
@@ -54,6 +84,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 56,
+							"texid": 1
+						}, 
+						{
+							"polys": 48,
+							"texid": 2
+						}, 
+						{
+							"polys": 190,
+							"texid": 0
+						}
+					],
 					"name": "mgf_karen_kujo_karen_bowclip",
 					"polys": 294,
 					"verts": 161
@@ -64,6 +108,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2235,
+							"texid": 0
+						}
+					],
 					"name": "mgf_karen_kujo_karen_hair",
 					"polys": 2235,
 					"verts": 1139
@@ -74,6 +124,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2584,
+							"texid": 3
+						}
+					],
 					"name": "mgf_karen_kujo_karen_eyes",
 					"polys": 2584,
 					"verts": 1332
@@ -84,6 +140,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 576,
+							"texid": 4
+						}
+					],
 					"name": "mgf_karen_kujo_karen_xwx",
 					"polys": 576,
 					"verts": 233

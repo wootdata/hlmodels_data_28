@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2265,
+							"texid": 0
+						}, 
+						{
+							"polys": 325,
+							"texid": 1
+						}
+					],
 					"name": "botC",
 					"polys": 2590,
 					"verts": 1520

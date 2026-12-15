@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1040,
+							"texid": 0
+						}
+					],
 					"name": "asian",
 					"polys": 1040,
 					"verts": 560
@@ -30,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 348,
+							"texid": 1
+						}
+					],
 					"name": "Asian-head3",
 					"polys": 348,
 					"verts": 179
@@ -40,11 +52,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 174,
+							"texid": 2
+						}
+					],
 					"name": "bomb_girdle",
 					"polys": 174,
 					"verts": 109

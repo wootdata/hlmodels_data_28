@@ -20,6 +20,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 171,
+							"texid": 0
+						}, 
+						{
+							"polys": 191,
+							"texid": 1
+						}, 
+						{
+							"polys": 12,
+							"texid": 2
+						}, 
+						{
+							"polys": 205,
+							"texid": 3
+						}, 
+						{
+							"polys": 199,
+							"texid": 4
+						}, 
+						{
+							"polys": 98,
+							"texid": 5
+						}
+					],
 					"name": "agent_insurgency_shotgun_DC_SHOTGUNNER_PLAYER",
 					"polys": 876,
 					"verts": 467

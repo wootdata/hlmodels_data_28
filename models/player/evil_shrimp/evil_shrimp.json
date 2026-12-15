@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 865,
+							"texid": 0
+						}
+					],
 					"name": "../dmatch/lowcount/Yoda/Yoda",
 					"polys": 865,
 					"verts": 346

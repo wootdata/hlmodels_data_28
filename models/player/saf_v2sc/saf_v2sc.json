@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 736,
+							"texid": 0
+						}, 
+						{
+							"polys": 366,
+							"texid": 1
+						}, 
+						{
+							"polys": 354,
+							"texid": 2
+						}
+					],
 					"name": "saf",
 					"polys": 1456,
 					"verts": 760

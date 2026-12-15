@@ -20,41 +20,137 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 388,
+							"texid": 0
+						}, 
+						{
+							"polys": 265,
+							"texid": 1
+						}
+					],
 					"name": "axis",
 					"polys": 653,
 					"verts": 352
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 388,
+							"texid": 0
+						}, 
+						{
+							"polys": 265,
+							"texid": 1
+						}, 
+						{
+							"polys": 324,
+							"texid": 2
+						}
+					],
 					"name": "rucksack",
 					"polys": 977,
 					"verts": 552
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 388,
+							"texid": 0
+						}, 
+						{
+							"polys": 265,
+							"texid": 1
+						}, 
+						{
+							"polys": 324,
+							"texid": 2
+						}, 
+						{
+							"polys": 286,
+							"texid": 3
+						}, 
+						{
+							"polys": 324,
+							"texid": 4
+						}
+					],
 					"name": "falllschirm",
 					"polys": 1587,
 					"verts": 766
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 448,
+							"texid": 0
+						}, 
+						{
+							"polys": 135,
+							"texid": 5
+						}
+					],
 					"name": "dead1",
 					"polys": 583,
 					"verts": 295
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 448,
+							"texid": 0
+						}, 
+						{
+							"polys": 4,
+							"texid": 5
+						}
+					],
 					"name": "dead2",
 					"polys": 452,
 					"verts": 233
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 415,
+							"texid": 0
+						}, 
+						{
+							"polys": 135,
+							"texid": 5
+						}
+					],
 					"name": "dead3",
 					"polys": 550,
 					"verts": 278
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 362,
+							"texid": 0
+						}, 
+						{
+							"polys": 135,
+							"texid": 5
+						}
+					],
 					"name": "dead4",
 					"polys": 497,
 					"verts": 255
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 244,
+							"texid": 0
+						}, 
+						{
+							"polys": 135,
+							"texid": 5
+						}
+					],
 					"name": "dead5",
 					"polys": 379,
 					"verts": 199

@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 169,
+							"texid": 0
+						}, 
+						{
+							"polys": 465,
+							"texid": 1
+						}, 
+						{
+							"polys": 120,
+							"texid": 2
+						}
+					],
 					"name": "../dmatch/lowcount/Sci/Sci",
 					"polys": 754,
 					"verts": 407

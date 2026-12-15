@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 791,
+							"texid": 0
+						}, 
+						{
+							"polys": 1558,
+							"texid": 1
+						}, 
+						{
+							"polys": 456,
+							"texid": 2
+						}
+					],
 					"name": "knives",
 					"polys": 2805,
 					"verts": 1742

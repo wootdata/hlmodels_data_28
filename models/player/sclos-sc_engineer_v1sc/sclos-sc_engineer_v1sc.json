@@ -25,6 +25,60 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 946,
+							"texid": 0
+						}, 
+						{
+							"polys": 896,
+							"texid": 1
+						}, 
+						{
+							"polys": 1172,
+							"texid": 2
+						}, 
+						{
+							"polys": 168,
+							"texid": 3
+						}, 
+						{
+							"polys": 10,
+							"texid": 4
+						}, 
+						{
+							"polys": 238,
+							"texid": 5
+						}, 
+						{
+							"polys": 8,
+							"texid": 6
+						}, 
+						{
+							"polys": 140,
+							"texid": 7
+						}, 
+						{
+							"polys": 64,
+							"texid": 8
+						}, 
+						{
+							"polys": 4,
+							"texid": 9
+						}, 
+						{
+							"polys": 84,
+							"texid": 10
+						}, 
+						{
+							"polys": 48,
+							"texid": 11
+						}, 
+						{
+							"polys": 39,
+							"texid": 12
+						}
+					],
 					"name": "bodyarmor",
 					"polys": 3817,
 					"verts": 1594
@@ -35,6 +89,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 826,
+							"texid": 13
+						}, 
+						{
+							"polys": 77,
+							"texid": 14
+						}, 
+						{
+							"polys": 160,
+							"texid": 15
+						}, 
+						{
+							"polys": 12,
+							"texid": 16
+						}, 
+						{
+							"polys": 12,
+							"texid": 17
+						}, 
+						{
+							"polys": 126,
+							"texid": 18
+						}, 
+						{
+							"polys": 12,
+							"texid": 19
+						}, 
+						{
+							"polys": 4,
+							"texid": 20
+						}, 
+						{
+							"polys": 2,
+							"texid": 21
+						}
+					],
 					"name": "bodyarmormich",
 					"polys": 1231,
 					"verts": 484
@@ -45,6 +137,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1768,
+							"texid": 22
+						}, 
+						{
+							"polys": 680,
+							"texid": 23
+						}, 
+						{
+							"polys": 156,
+							"texid": 13
+						}, 
+						{
+							"polys": 164,
+							"texid": 24
+						}, 
+						{
+							"polys": 418,
+							"texid": 25
+						}, 
+						{
+							"polys": 151,
+							"texid": 26
+						}
+					],
 					"name": "bodyhead",
 					"polys": 3337,
 					"verts": 760
@@ -55,6 +173,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 570,
+							"texid": 13
+						}, 
+						{
+							"polys": 343,
+							"texid": 0
+						}, 
+						{
+							"polys": 132,
+							"texid": 27
+						}, 
+						{
+							"polys": 859,
+							"texid": 28
+						}
+					],
 					"name": "bodyleg",
 					"polys": 1904,
 					"verts": 1084

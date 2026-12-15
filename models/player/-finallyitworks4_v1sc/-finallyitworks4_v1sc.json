@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 174,
+							"texid": 0
+						}, 
+						{
+							"polys": 174,
+							"texid": 1
+						}, 
+						{
+							"polys": 174,
+							"texid": 2
+						}, 
+						{
+							"polys": 174,
+							"texid": 3
+						}
+					],
 					"name": "LoliPirate_Faces_Ref",
 					"polys": 696,
 					"verts": 416
@@ -35,6 +53,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 278,
+							"texid": 4
+						}, 
+						{
+							"polys": 1872,
+							"texid": 5
+						}
+					],
 					"name": "LoliPirate_Head_Ref",
 					"polys": 2150,
 					"verts": 1075
@@ -45,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 208,
+							"texid": 6
+						}
+					],
 					"name": "LoliPirate_Body_Ref",
 					"polys": 208,
 					"verts": 47
@@ -55,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 224,
+							"texid": 7
+						}
+					],
 					"name": "LoliPirate_Eye_Ref",
 					"polys": 224,
 					"verts": 170
@@ -65,6 +105,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 140,
+							"texid": 8
+						}, 
+						{
+							"polys": 988,
+							"texid": 9
+						}, 
+						{
+							"polys": 161,
+							"texid": 10
+						}, 
+						{
+							"polys": 64,
+							"texid": 11
+						}, 
+						{
+							"polys": 44,
+							"texid": 12
+						}, 
+						{
+							"polys": 34,
+							"texid": 13
+						}, 
+						{
+							"polys": 168,
+							"texid": 14
+						}
+					],
 					"name": "vest",
 					"polys": 1599,
 					"verts": 976
@@ -75,6 +145,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 208,
+							"texid": 15
+						}, 
+						{
+							"polys": 260,
+							"texid": 16
+						}, 
+						{
+							"polys": 286,
+							"texid": 12
+						}, 
+						{
+							"polys": 100,
+							"texid": 9
+						}, 
+						{
+							"polys": 77,
+							"texid": 17
+						}
+					],
 					"name": "pants",
 					"polys": 931,
 					"verts": 526
@@ -85,6 +177,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 184,
+							"texid": 18
+						}, 
+						{
+							"polys": 222,
+							"texid": 11
+						}, 
+						{
+							"polys": 108,
+							"texid": 5
+						}, 
+						{
+							"polys": 948,
+							"texid": 19
+						}, 
+						{
+							"polys": 80,
+							"texid": 20
+						}
+					],
 					"name": "hands",
 					"polys": 1542,
 					"verts": 832
@@ -95,6 +209,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 320,
+							"texid": 21
+						}
+					],
 					"name": "boots",
 					"polys": 320,
 					"verts": 170
@@ -105,6 +225,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1576,
+							"texid": 10
+						}
+					],
 					"name": "backpack",
 					"polys": 1576,
 					"verts": 400
@@ -115,6 +241,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 48,
+							"texid": 9
+						}
+					],
 					"name": "backammo",
 					"polys": 48,
 					"verts": 30

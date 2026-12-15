@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1688,
+							"texid": 0
+						}, 
+						{
+							"polys": 268,
+							"texid": 1
+						}, 
+						{
+							"polys": 54,
+							"texid": 2
+						}, 
+						{
+							"polys": 595,
+							"texid": 3
+						}
+					],
 					"name": "KOS_ref",
 					"polys": 2605,
 					"verts": 1331

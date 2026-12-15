@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 690,
+							"texid": 0
+						}, 
+						{
+							"polys": 127,
+							"texid": 1
+						}
+					],
 					"name": "Raptor",
 					"polys": 817,
 					"verts": 426
@@ -35,6 +45,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 168,
+							"texid": 2
+						}, 
+						{
+							"polys": 3000,
+							"texid": 3
+						}
+					],
 					"name": "1",
 					"polys": 3168,
 					"verts": 776

@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 226,
+							"texid": 0
+						}, 
+						{
+							"polys": 422,
+							"texid": 1
+						}
+					],
 					"name": "../dmatch/kringle/kringle",
 					"polys": 648,
 					"verts": 345

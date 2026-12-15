@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3113,
+							"texid": 0
+						}, 
+						{
+							"polys": 186,
+							"texid": 1
+						}
+					],
 					"name": "Bruno",
 					"polys": 3299,
 					"verts": 1762

@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 70,
+							"texid": 0
+						}, 
+						{
+							"polys": 758,
+							"texid": 1
+						}, 
+						{
+							"polys": 1776,
+							"texid": 2
+						}, 
+						{
+							"polys": 36,
+							"texid": 3
+						}
+					],
 					"name": "Wario1",
 					"polys": 2640,
 					"verts": 1383
@@ -30,6 +48,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 730,
+							"texid": 2
+						}, 
+						{
+							"polys": 1733,
+							"texid": 4
+						}
+					],
 					"name": "Wario2",
 					"polys": 2463,
 					"verts": 1343

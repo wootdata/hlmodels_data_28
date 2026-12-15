@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 718,
+							"texid": 0
+						}, 
+						{
+							"polys": 468,
+							"texid": 1
+						}, 
+						{
+							"polys": 58,
+							"texid": 2
+						}, 
+						{
+							"polys": 703,
+							"texid": 3
+						}
+					],
 					"name": "hitman",
 					"polys": 1947,
 					"verts": 1038

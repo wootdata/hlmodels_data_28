@@ -20,11 +20,26 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 508,
+							"texid": 0
+						}, 
+						{
+							"polys": 508,
+							"texid": 1
+						}, 
+						{
+							"polys": 508,
+							"texid": 2
+						}
+					],
 					"name": "crowbar",
 					"polys": 1524,
 					"verts": 256
@@ -35,6 +50,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 88,
+							"texid": 3
+						}, 
+						{
+							"polys": 765,
+							"texid": 4
+						}, 
+						{
+							"polys": 6,
+							"texid": 5
+						}, 
+						{
+							"polys": 575,
+							"texid": 6
+						}, 
+						{
+							"polys": 352,
+							"texid": 7
+						}, 
+						{
+							"polys": 174,
+							"texid": 8
+						}, 
+						{
+							"polys": 106,
+							"texid": 9
+						}
+					],
 					"name": "spy",
 					"polys": 2066,
 					"verts": 778

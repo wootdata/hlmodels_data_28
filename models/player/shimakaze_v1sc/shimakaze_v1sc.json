@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2840,
+							"texid": 0
+						}
+					],
 					"name": "body",
 					"polys": 2840,
 					"verts": 1488
@@ -30,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1106,
+							"texid": 0
+						}
+					],
 					"name": "head",
 					"polys": 1106,
 					"verts": 612
@@ -40,6 +52,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 699,
+							"texid": 0
+						}
+					],
 					"name": "hair",
 					"polys": 699,
 					"verts": 362
@@ -50,6 +68,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1794,
+							"texid": 0
+						}
+					],
 					"name": "op",
 					"polys": 1794,
 					"verts": 1044

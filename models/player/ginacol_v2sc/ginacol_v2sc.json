@@ -20,6 +20,80 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 120,
+							"texid": 0
+						}, 
+						{
+							"polys": 42,
+							"texid": 1
+						}, 
+						{
+							"polys": 24,
+							"texid": 2
+						}, 
+						{
+							"polys": 45,
+							"texid": 3
+						}, 
+						{
+							"polys": 22,
+							"texid": 4
+						}, 
+						{
+							"polys": 8,
+							"texid": 5
+						}, 
+						{
+							"polys": 13,
+							"texid": 6
+						}, 
+						{
+							"polys": 18,
+							"texid": 7
+						}, 
+						{
+							"polys": 44,
+							"texid": 8
+						}, 
+						{
+							"polys": 24,
+							"texid": 9
+						}, 
+						{
+							"polys": 8,
+							"texid": 10
+						}, 
+						{
+							"polys": 8,
+							"texid": 11
+						}, 
+						{
+							"polys": 8,
+							"texid": 12
+						}, 
+						{
+							"polys": 8,
+							"texid": 13
+						}, 
+						{
+							"polys": 54,
+							"texid": 14
+						}, 
+						{
+							"polys": 28,
+							"texid": 15
+						}, 
+						{
+							"polys": 6,
+							"texid": 16
+						}, 
+						{
+							"polys": 8,
+							"texid": 17
+						}
+					],
 					"name": "PLAYER_Template_Biped(female)1",
 					"polys": 488,
 					"verts": 256
@@ -30,11 +104,35 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 252,
+							"texid": 18
+						}, 
+						{
+							"polys": 111,
+							"texid": 19
+						}, 
+						{
+							"polys": 63,
+							"texid": 20
+						}
+					],
 					"name": "PLAYER_Template_Biped(Coltette_Head)2",
 					"polys": 426,
 					"verts": 234
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 106,
+							"texid": 21
+						}, 
+						{
+							"polys": 63,
+							"texid": 22
+						}
+					],
 					"name": "PLAYER_Template_Biped(Gina_Head)2",
 					"polys": 169,
 					"verts": 93

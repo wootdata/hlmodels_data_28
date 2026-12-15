@@ -20,11 +20,31 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 269,
+							"texid": 0
+						}, 
+						{
+							"polys": 201,
+							"texid": 1
+						}
+					],
 					"name": "../dmatch/lowcount/rgrunt/DMRGrunt_Template_Biped1",
 					"polys": 470,
 					"verts": 251
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 269,
+							"texid": 0
+						}, 
+						{
+							"polys": 201,
+							"texid": 1
+						}
+					],
 					"name": "../dmatch/lowcount/rgrunt/DMRGrunt_Template_Biped1",
 					"polys": 470,
 					"verts": 251

@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 240,
+							"texid": 0
+						}, 
+						{
+							"polys": 96,
+							"texid": 1
+						}
+					],
 					"name": "Scientist_Ref",
 					"polys": 336,
 					"verts": 178

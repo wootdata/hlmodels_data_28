@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 562,
+							"texid": 0
+						}
+					],
 					"name": "Cannibal_Template1",
 					"polys": 562,
 					"verts": 316

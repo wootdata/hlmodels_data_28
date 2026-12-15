@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 84,
+							"texid": 0
+						}, 
+						{
+							"polys": 129,
+							"texid": 1
+						}, 
+						{
+							"polys": 8,
+							"texid": 2
+						}, 
+						{
+							"polys": 672,
+							"texid": 3
+						}
+					],
 					"name": "GORDON_BODY",
 					"polys": 893,
 					"verts": 431
@@ -30,6 +48,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 42,
+							"texid": 4
+						}, 
+						{
+							"polys": 294,
+							"texid": 5
+						}, 
+						{
+							"polys": 114,
+							"texid": 3
+						}, 
+						{
+							"polys": 46,
+							"texid": 6
+						}, 
+						{
+							"polys": 42,
+							"texid": 1
+						}
+					],
 					"name": "GORDON_ARMS",
 					"polys": 538,
 					"verts": 277
@@ -40,11 +80,63 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 104,
+							"texid": 7
+						}, 
+						{
+							"polys": 64,
+							"texid": 8
+						}, 
+						{
+							"polys": 13,
+							"texid": 9
+						}, 
+						{
+							"polys": 204,
+							"texid": 10
+						}, 
+						{
+							"polys": 279,
+							"texid": 11
+						}, 
+						{
+							"polys": 71,
+							"texid": 12
+						}, 
+						{
+							"polys": 12,
+							"texid": 13
+						}
+					],
 					"name": "GORDON_HEAD",
 					"polys": 747,
 					"verts": 381
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 10,
+							"texid": 14
+						}, 
+						{
+							"polys": 8,
+							"texid": 15
+						}, 
+						{
+							"polys": 18,
+							"texid": 16
+						}, 
+						{
+							"polys": 27,
+							"texid": 17
+						}, 
+						{
+							"polys": 55,
+							"texid": 18
+						}
+					],
 					"name": "GORDON_HELMET",
 					"polys": 118,
 					"verts": 64

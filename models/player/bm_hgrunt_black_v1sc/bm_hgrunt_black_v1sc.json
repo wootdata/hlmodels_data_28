@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3134,
+							"texid": 0
+						}
+					],
 					"name": "bm_hgrunt_black_op4_hgrunt_opforf_HECU_Body",
 					"polys": 3134,
 					"verts": 1669
@@ -30,6 +36,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2241,
+							"texid": 1
+						}, 
+						{
+							"polys": 48,
+							"texid": 2
+						}, 
+						{
+							"polys": 330,
+							"texid": 3
+						}, 
+						{
+							"polys": 485,
+							"texid": 4
+						}, 
+						{
+							"polys": 36,
+							"texid": 5
+						}, 
+						{
+							"polys": 36,
+							"texid": 6
+						}, 
+						{
+							"polys": 452,
+							"texid": 7
+						}
+					],
 					"name": "bm_hgrunt_black_op4_hgrunt_opforf_HECU_Black_OPFOR",
 					"polys": 3628,
 					"verts": 1476
@@ -40,6 +76,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1140,
+							"texid": 8
+						}
+					],
 					"name": "bm_hgrunt_black_op4_hgrunt_opforf_HECU_Gloves",
 					"polys": 1140,
 					"verts": 580

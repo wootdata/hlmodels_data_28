@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 448,
+							"texid": 0
+						}
+					],
 					"name": "hands",
 					"polys": 448,
 					"verts": 226
@@ -30,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3494,
+							"texid": 1
+						}
+					],
 					"name": "tonyHair_mod",
 					"polys": 3494,
 					"verts": 1827
@@ -40,6 +52,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 128,
+							"texid": 2
+						}
+					],
 					"name": "tonyArms_mod",
 					"polys": 128,
 					"verts": 72
@@ -50,6 +68,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 172,
+							"texid": 3
+						}, 
+						{
+							"polys": 915,
+							"texid": 4
+						}, 
+						{
+							"polys": 80,
+							"texid": 5
+						}, 
+						{
+							"polys": 80,
+							"texid": 6
+						}, 
+						{
+							"polys": 236,
+							"texid": 2
+						}, 
+						{
+							"polys": 36,
+							"texid": 7
+						}, 
+						{
+							"polys": 56,
+							"texid": 8
+						}
+					],
 					"name": "tonyBody_mod",
 					"polys": 1575,
 					"verts": 838

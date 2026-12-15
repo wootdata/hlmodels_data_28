@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1275,
+							"texid": 0
+						}, 
+						{
+							"polys": 1137,
+							"texid": 1
+						}
+					],
 					"name": "trin",
 					"polys": 2412,
 					"verts": 1266

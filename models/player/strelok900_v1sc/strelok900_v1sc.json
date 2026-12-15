@@ -25,6 +25,48 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 568,
+							"texid": 0
+						}, 
+						{
+							"polys": 548,
+							"texid": 1
+						}, 
+						{
+							"polys": 677,
+							"texid": 2
+						}, 
+						{
+							"polys": 180,
+							"texid": 3
+						}, 
+						{
+							"polys": 320,
+							"texid": 4
+						}, 
+						{
+							"polys": 422,
+							"texid": 5
+						}, 
+						{
+							"polys": 148,
+							"texid": 6
+						}, 
+						{
+							"polys": 135,
+							"texid": 7
+						}, 
+						{
+							"polys": 438,
+							"texid": 8
+						}, 
+						{
+							"polys": 14,
+							"texid": 9
+						}
+					],
 					"name": "marine-meu",
 					"polys": 3450,
 					"verts": 1995

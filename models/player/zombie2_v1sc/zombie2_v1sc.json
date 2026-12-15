@@ -20,6 +20,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 748,
+							"texid": 0
+						}, 
+						{
+							"polys": 168,
+							"texid": 1
+						}, 
+						{
+							"polys": 77,
+							"texid": 2
+						}, 
+						{
+							"polys": 372,
+							"texid": 3
+						}, 
+						{
+							"polys": 608,
+							"texid": 4
+						}, 
+						{
+							"polys": 144,
+							"texid": 5
+						}
+					],
 					"name": "zombie_ref",
 					"polys": 2117,
 					"verts": 1109

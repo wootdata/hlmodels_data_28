@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 503,
+							"texid": 0
+						}
+					],
 					"name": "sakak3",
 					"polys": 503,
 					"verts": 273

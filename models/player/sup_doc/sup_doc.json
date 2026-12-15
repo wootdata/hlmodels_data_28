@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 164,
+							"texid": 0
+						}
+					],
 					"name": "telecom",
 					"polys": 164,
 					"verts": 96

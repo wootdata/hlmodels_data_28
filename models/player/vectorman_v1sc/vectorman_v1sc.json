@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2036,
+							"texid": 0
+						}, 
+						{
+							"polys": 1056,
+							"texid": 1
+						}, 
+						{
+							"polys": 16,
+							"texid": 2
+						}, 
+						{
+							"polys": 4,
+							"texid": 3
+						}
+					],
 					"name": "vectorman_reference_top",
 					"polys": 3112,
 					"verts": 1659
@@ -30,6 +48,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3048,
+							"texid": 0
+						}, 
+						{
+							"polys": 2640,
+							"texid": 1
+						}, 
+						{
+							"polys": 28,
+							"texid": 4
+						}
+					],
 					"name": "vectorman_reference_bottom",
 					"polys": 5716,
 					"verts": 1696

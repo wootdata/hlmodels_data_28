@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1324,
+							"texid": 0
+						}
+					],
 					"name": "Converted_By_Jendr",
 					"polys": 1324,
 					"verts": 676

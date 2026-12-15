@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1616,
+							"texid": 0
+						}
+					],
 					"name": "KC_BODY1",
 					"polys": 1616,
 					"verts": 854
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 784,
+							"texid": 1
+						}
+					],
 					"name": "KC_BODY2",
 					"polys": 784,
 					"verts": 429
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2128,
+							"texid": 2
+						}
+					],
 					"name": "KC_BODY3",
 					"polys": 2128,
 					"verts": 1101
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 620,
+							"texid": 3
+						}
+					],
 					"name": "KC_BODY4",
 					"polys": 620,
 					"verts": 337
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 416,
+							"texid": 4
+						}
+					],
 					"name": "KC_CHAIN",
 					"polys": 416,
 					"verts": 216
@@ -75,6 +105,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 520,
+							"texid": 5
+						}, 
+						{
+							"polys": 112,
+							"texid": 6
+						}, 
+						{
+							"polys": 80,
+							"texid": 7
+						}
+					],
 					"name": "KC_EYES",
 					"polys": 712,
 					"verts": 439
@@ -85,6 +129,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1916,
+							"texid": 8
+						}
+					],
 					"name": "KC_HAIR",
 					"polys": 1916,
 					"verts": 1004
@@ -95,6 +145,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2122,
+							"texid": 9
+						}, 
+						{
+							"polys": 48,
+							"texid": 10
+						}
+					],
 					"name": "KC_HANDS",
 					"polys": 2170,
 					"verts": 1108
@@ -105,6 +165,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1646,
+							"texid": 11
+						}
+					],
 					"name": "KC_HEAD1",
 					"polys": 1646,
 					"verts": 875
@@ -115,6 +181,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1436,
+							"texid": 11
+						}
+					],
 					"name": "KC_HEAD2",
 					"polys": 1436,
 					"verts": 768
@@ -125,6 +197,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1956,
+							"texid": 12
+						}, 
+						{
+							"polys": 380,
+							"texid": 13
+						}
+					],
 					"name": "KC_PANTS",
 					"polys": 2336,
 					"verts": 1222
@@ -135,6 +217,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1332,
+							"texid": 14
+						}
+					],
 					"name": "KC_SHOES",
 					"polys": 1332,
 					"verts": 834

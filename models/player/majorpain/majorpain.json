@@ -20,11 +20,23 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 760,
+							"texid": 0
+						}
+					],
 					"name": "Michigan/Michigan",
 					"polys": 760,
 					"verts": 394
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 760,
+							"texid": 0
+						}
+					],
 					"name": "Michigan/Michigan",
 					"polys": 760,
 					"verts": 394

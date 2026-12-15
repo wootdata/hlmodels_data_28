@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2397,
+							"texid": 0
+						}
+					],
 					"name": "minoriko1",
 					"polys": 2397,
 					"verts": 1360
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2302,
+							"texid": 0
+						}
+					],
 					"name": "minoriko2",
 					"polys": 2302,
 					"verts": 1199
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1156,
+							"texid": 0
+						}
+					],
 					"name": "minoriko3",
 					"polys": 1156,
 					"verts": 581

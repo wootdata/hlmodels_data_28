@@ -20,6 +20,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 376,
+							"texid": 0
+						}, 
+						{
+							"polys": 1152,
+							"texid": 1
+						}, 
+						{
+							"polys": 80,
+							"texid": 2
+						}, 
+						{
+							"polys": 166,
+							"texid": 3
+						}, 
+						{
+							"polys": 582,
+							"texid": 4
+						}
+					],
 					"name": "scientist",
 					"polys": 2356,
 					"verts": 1153
@@ -30,6 +52,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2973,
+							"texid": 5
+						}, 
+						{
+							"polys": 162,
+							"texid": 6
+						}, 
+						{
+							"polys": 129,
+							"texid": 7
+						}, 
+						{
+							"polys": 96,
+							"texid": 8
+						}, 
+						{
+							"polys": 84,
+							"texid": 9
+						}, 
+						{
+							"polys": 3,
+							"texid": 10
+						}, 
+						{
+							"polys": 96,
+							"texid": 11
+						}
+					],
 					"name": "tc_fscientist_head_1",
 					"polys": 3543,
 					"verts": 1815
@@ -40,6 +92,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 12,
+							"texid": 12
+						}, 
+						{
+							"polys": 20,
+							"texid": 13
+						}, 
+						{
+							"polys": 230,
+							"texid": 14
+						}, 
+						{
+							"polys": 2,
+							"texid": 15
+						}
+					],
 					"name": "others",
 					"polys": 264,
 					"verts": 169

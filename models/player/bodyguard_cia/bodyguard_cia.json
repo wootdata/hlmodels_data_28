@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 664,
+							"texid": 0
+						}, 
+						{
+							"polys": 139,
+							"texid": 1
+						}, 
+						{
+							"polys": 120,
+							"texid": 2
+						}, 
+						{
+							"polys": 448,
+							"texid": 3
+						}
+					],
 					"name": "bodyguard_gman_torso_ref",
 					"polys": 1371,
 					"verts": 649
@@ -30,6 +48,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 24,
+							"texid": 4
+						}, 
+						{
+							"polys": 620,
+							"texid": 5
+						}, 
+						{
+							"polys": 24,
+							"texid": 6
+						}
+					],
 					"name": "bodyguard_gman_head_ref",
 					"polys": 668,
 					"verts": 375
@@ -40,6 +72,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 312,
+							"texid": 1
+						}, 
+						{
+							"polys": 390,
+							"texid": 0
+						}, 
+						{
+							"polys": 24,
+							"texid": 2
+						}
+					],
 					"name": "bodyguard_gman_legs_ref",
 					"polys": 726,
 					"verts": 369
@@ -50,6 +96,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3862,
+							"texid": 7
+						}
+					],
 					"name": "chaleco",
 					"polys": 3862,
 					"verts": 1997
@@ -60,6 +112,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 457,
+							"texid": 7
+						}
+					],
 					"name": "back1",
 					"polys": 457,
 					"verts": 267

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 262,
+							"texid": 0
+						}
+					],
 					"name": "references\\FreeKill_requests\\AquaFresh\\AquaFresh",
 					"polys": 262,
 					"verts": 132

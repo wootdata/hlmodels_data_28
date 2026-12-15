@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1458,
+							"texid": 0
+						}
+					],
 					"name": "touhou_momiji_momiji1a",
 					"polys": 1458,
 					"verts": 896

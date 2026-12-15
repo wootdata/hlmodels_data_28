@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1538,
+							"texid": 0
+						}
+					],
 					"name": "ASH_HAIR",
 					"polys": 1538,
 					"verts": 812
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1902,
+							"texid": 0
+						}
+					],
 					"name": "ASH_HEAD",
 					"polys": 1902,
 					"verts": 980
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1456,
+							"texid": 0
+						}
+					],
 					"name": "ASH_LEGS",
 					"polys": 1456,
 					"verts": 774
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1393,
+							"texid": 0
+						}
+					],
 					"name": "ASH_TORSO",
 					"polys": 1393,
 					"verts": 712
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1826,
+							"texid": 0
+						}
+					],
 					"name": "ASH_HANDS",
 					"polys": 1826,
 					"verts": 986

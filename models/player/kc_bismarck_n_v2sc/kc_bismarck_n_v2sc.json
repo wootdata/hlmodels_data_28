@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1286,
+							"texid": 0
+						}
+					],
 					"name": "cap",
 					"polys": 1286,
 					"verts": 689
@@ -30,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2794,
+							"texid": 0
+						}
+					],
 					"name": "head",
 					"polys": 2794,
 					"verts": 1558
@@ -40,6 +52,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1374,
+							"texid": 0
+						}
+					],
 					"name": "hair1",
 					"polys": 1374,
 					"verts": 696
@@ -50,6 +68,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 860,
+							"texid": 0
+						}
+					],
 					"name": "hair2",
 					"polys": 860,
 					"verts": 472
@@ -60,6 +84,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 746,
+							"texid": 0
+						}
+					],
 					"name": "hair3",
 					"polys": 746,
 					"verts": 421
@@ -70,6 +100,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3680,
+							"texid": 0
+						}
+					],
 					"name": "bodyL",
 					"polys": 3680,
 					"verts": 1883
@@ -80,6 +116,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 866,
+							"texid": 0
+						}
+					],
 					"name": "body",
 					"polys": 866,
 					"verts": 473
@@ -90,6 +132,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1092,
+							"texid": 0
+						}
+					],
 					"name": "bodyR",
 					"polys": 1092,
 					"verts": 611
@@ -100,6 +148,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2512,
+							"texid": 0
+						}
+					],
 					"name": "op",
 					"polys": 2512,
 					"verts": 1408
@@ -110,6 +164,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2236,
+							"texid": 0
+						}
+					],
 					"name": "leg",
 					"polys": 2236,
 					"verts": 1174
@@ -120,6 +180,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1940,
+							"texid": 0
+						}
+					],
 					"name": "foot",
 					"polys": 1940,
 					"verts": 990

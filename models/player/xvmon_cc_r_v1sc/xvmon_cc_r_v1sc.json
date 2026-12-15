@@ -4,6 +4,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1350,
+							"texid": 0
+						}
+					],
 					"name": "Xbody00R",
 					"polys": 1350,
 					"verts": 759
@@ -14,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 120,
+							"texid": 1
+						}
+					],
 					"name": "XbodyEyes",
 					"polys": 120,
 					"verts": 76
@@ -24,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2320,
+							"texid": 0
+						}
+					],
 					"name": "Xbody01R",
 					"polys": 2320,
 					"verts": 1191
@@ -34,6 +52,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1440,
+							"texid": 0
+						}
+					],
 					"name": "Xbody02R",
 					"polys": 1440,
 					"verts": 729

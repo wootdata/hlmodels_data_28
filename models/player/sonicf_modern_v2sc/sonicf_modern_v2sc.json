@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2444,
+							"texid": 0
+						}, 
+						{
+							"polys": 36,
+							"texid": 1
+						}, 
+						{
+							"polys": 472,
+							"texid": 2
+						}
+					],
 					"name": "SonicForces1",
 					"polys": 2952,
 					"verts": 1653
@@ -30,6 +44,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3432,
+							"texid": 0
+						}
+					],
 					"name": "SonicForces2",
 					"polys": 3432,
 					"verts": 1720
@@ -40,6 +60,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3432,
+							"texid": 0
+						}
+					],
 					"name": "SonicForces3",
 					"polys": 3432,
 					"verts": 1720
@@ -50,6 +76,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2160,
+							"texid": 0
+						}
+					],
 					"name": "SonicForces4",
 					"polys": 2160,
 					"verts": 1155
@@ -60,6 +92,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2160,
+							"texid": 0
+						}
+					],
 					"name": "SonicForces5",
 					"polys": 2160,
 					"verts": 1156
@@ -70,6 +108,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3432,
+							"texid": 0
+						}
+					],
 					"name": "SonicForces6",
 					"polys": 3432,
 					"verts": 1720
@@ -80,6 +124,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2160,
+							"texid": 0
+						}
+					],
 					"name": "SonicForces7",
 					"polys": 2160,
 					"verts": 1155
@@ -90,6 +140,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2969,
+							"texid": 0
+						}
+					],
 					"name": "SonicForces8",
 					"polys": 2969,
 					"verts": 1587
@@ -100,6 +156,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1212,
+							"texid": 0
+						}
+					],
 					"name": "SonicForces9",
 					"polys": 1212,
 					"verts": 636
@@ -110,6 +172,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3285,
+							"texid": 0
+						}
+					],
 					"name": "SonicForces10",
 					"polys": 3285,
 					"verts": 1736

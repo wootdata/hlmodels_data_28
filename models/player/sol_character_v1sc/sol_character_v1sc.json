@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3848,
+							"texid": 0
+						}
+					],
 					"name": "sol_charackter",
 					"polys": 3848,
 					"verts": 1952

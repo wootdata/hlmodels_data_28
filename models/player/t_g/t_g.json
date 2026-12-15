@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 566,
+							"texid": 0
+						}, 
+						{
+							"polys": 94,
+							"texid": 1
+						}
+					],
 					"name": "../dmatch/lowcount/pheonix/pheonix",
 					"polys": 660,
 					"verts": 363

@@ -20,11 +20,31 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1002,
+							"texid": 0
+						}, 
+						{
+							"polys": 1440,
+							"texid": 1
+						}
+					],
 					"name": "dean",
 					"polys": 2442,
 					"verts": 1247
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 1002,
+							"texid": 0
+						}, 
+						{
+							"polys": 1440,
+							"texid": 1
+						}
+					],
 					"name": "dean",
 					"polys": 2442,
 					"verts": 1247

@@ -4,6 +4,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 180,
+							"texid": 0
+						}
+					],
 					"name": "sprt_tiefighter.mdl",
 					"polys": 180,
 					"verts": 92

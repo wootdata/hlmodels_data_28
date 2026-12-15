@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1613,
+							"texid": 0
+						}, 
+						{
+							"polys": 422,
+							"texid": 1
+						}
+					],
 					"name": "ENDO1",
 					"polys": 2035,
 					"verts": 1460
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2794,
+							"texid": 2
+						}
+					],
 					"name": "BODY1",
 					"polys": 2794,
 					"verts": 1730
@@ -45,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2406,
+							"texid": 0
+						}
+					],
 					"name": "ENDO_C",
 					"polys": 2406,
 					"verts": 1761
@@ -55,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1257,
+							"texid": 2
+						}
+					],
 					"name": "CABEZA",
 					"polys": 1257,
 					"verts": 676

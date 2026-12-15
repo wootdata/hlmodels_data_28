@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 475,
+							"texid": 0
+						}, 
+						{
+							"polys": 418,
+							"texid": 1
+						}, 
+						{
+							"polys": 436,
+							"texid": 2
+						}, 
+						{
+							"polys": 132,
+							"texid": 3
+						}, 
+						{
+							"polys": 530,
+							"texid": 4
+						}, 
+						{
+							"polys": 198,
+							"texid": 5
+						}
+					],
 					"name": "smpantestarm2pl01",
 					"polys": 2189,
 					"verts": 1349
@@ -35,6 +61,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1619,
+							"texid": 6
+						}, 
+						{
+							"polys": 788,
+							"texid": 7
+						}
+					],
 					"name": "misccpl014",
 					"polys": 2407,
 					"verts": 1808
@@ -45,6 +81,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3632,
+							"texid": 8
+						}
+					],
 					"name": "face",
 					"polys": 3632,
 					"verts": 1880
@@ -55,6 +97,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 245,
+							"texid": 9
+						}
+					],
 					"name": "shirt",
 					"polys": 245,
 					"verts": 161

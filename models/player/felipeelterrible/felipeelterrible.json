@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 120,
+							"texid": 0
+						}, 
+						{
+							"polys": 247,
+							"texid": 1
+						}, 
+						{
+							"polys": 163,
+							"texid": 2
+						}, 
+						{
+							"polys": 28,
+							"texid": 3
+						}
+					],
 					"name": "felipeBody",
 					"polys": 558,
 					"verts": 293
@@ -30,6 +48,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 96,
+							"texid": 1
+						}, 
+						{
+							"polys": 52,
+							"texid": 2
+						}
+					],
 					"name": "felipeArms",
 					"polys": 148,
 					"verts": 82

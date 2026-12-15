@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3000,
+							"texid": 0
+						}
+					],
 					"name": "re_zero_subaru_P1",
 					"polys": 3000,
 					"verts": 1596
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3000,
+							"texid": 0
+						}
+					],
 					"name": "re_zero_subaru_P2",
 					"polys": 3000,
 					"verts": 1646
@@ -45,6 +57,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 186,
+							"texid": 0
+						}, 
+						{
+							"polys": 2814,
+							"texid": 1
+						}
+					],
 					"name": "re_zero_subaru_P3",
 					"polys": 3000,
 					"verts": 1649
@@ -55,6 +77,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 98,
+							"texid": 1
+						}, 
+						{
+							"polys": 2184,
+							"texid": 2
+						}, 
+						{
+							"polys": 128,
+							"texid": 3
+						}
+					],
 					"name": "re_zero_subaru_P4",
 					"polys": 2410,
 					"verts": 1438

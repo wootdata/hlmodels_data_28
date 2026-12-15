@@ -20,11 +20,31 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 774,
+							"texid": 0
+						}, 
+						{
+							"polys": 412,
+							"texid": 1
+						}
+					],
 					"name": "homer1",
 					"polys": 1186,
 					"verts": 633
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 774,
+							"texid": 0
+						}, 
+						{
+							"polys": 412,
+							"texid": 1
+						}
+					],
 					"name": "homer1",
 					"polys": 1186,
 					"verts": 633

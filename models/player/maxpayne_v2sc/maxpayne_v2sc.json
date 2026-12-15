@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 320,
+							"texid": 0
+						}, 
+						{
+							"polys": 799,
+							"texid": 1
+						}, 
+						{
+							"polys": 468,
+							"texid": 2
+						}, 
+						{
+							"polys": 227,
+							"texid": 3
+						}
+					],
 					"name": "maxpayne",
 					"polys": 1814,
 					"verts": 882

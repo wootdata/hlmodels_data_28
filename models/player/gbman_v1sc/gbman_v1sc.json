@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1302,
+							"texid": 0
+						}
+					],
 					"name": "xaxa",
 					"polys": 1302,
 					"verts": 701

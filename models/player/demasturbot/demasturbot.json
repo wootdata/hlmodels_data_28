@@ -20,6 +20,104 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 351,
+							"texid": 6
+						}, 
+						{
+							"polys": 7,
+							"texid": 7
+						}, 
+						{
+							"polys": 48,
+							"texid": 8
+						}, 
+						{
+							"polys": 397,
+							"texid": 9
+						}, 
+						{
+							"polys": 238,
+							"texid": 10
+						}, 
+						{
+							"polys": 460,
+							"texid": 11
+						}, 
+						{
+							"polys": 226,
+							"texid": 12
+						}, 
+						{
+							"polys": 518,
+							"texid": 13
+						}, 
+						{
+							"polys": 31,
+							"texid": 14
+						}, 
+						{
+							"polys": 24,
+							"texid": 15
+						}, 
+						{
+							"polys": 46,
+							"texid": 16
+						}, 
+						{
+							"polys": 15,
+							"texid": 17
+						}, 
+						{
+							"polys": 46,
+							"texid": 18
+						}, 
+						{
+							"polys": 2,
+							"texid": 19
+						}, 
+						{
+							"polys": 1,
+							"texid": 20
+						}, 
+						{
+							"polys": 240,
+							"texid": 21
+						}, 
+						{
+							"polys": 16,
+							"texid": 22
+						}, 
+						{
+							"polys": 60,
+							"texid": 23
+						}, 
+						{
+							"polys": 33,
+							"texid": 0
+						}, 
+						{
+							"polys": 32,
+							"texid": 2
+						}, 
+						{
+							"polys": 96,
+							"texid": 3
+						}, 
+						{
+							"polys": 4,
+							"texid": 4
+						}, 
+						{
+							"polys": 150,
+							"texid": 5
+						}, 
+						{
+							"polys": 14,
+							"texid": 1
+						}
+					],
 					"name": "Demasturbot_Pidaras",
 					"polys": 3055,
 					"verts": 1724

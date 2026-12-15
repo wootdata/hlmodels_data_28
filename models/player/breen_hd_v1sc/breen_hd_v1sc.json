@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 13,
+							"texid": 0
+						}, 
+						{
+							"polys": 202,
+							"texid": 1
+						}, 
+						{
+							"polys": 2842,
+							"texid": 2
+						}, 
+						{
+							"polys": 13,
+							"texid": 3
+						}, 
+						{
+							"polys": 144,
+							"texid": 4
+						}
+					],
 					"name": "breen_head",
 					"polys": 3214,
 					"verts": 1649
@@ -35,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2532,
+							"texid": 4
+						}
+					],
 					"name": "breen_chest",
 					"polys": 2532,
 					"verts": 1286
@@ -45,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 888,
+							"texid": 4
+						}
+					],
 					"name": "breen_leg",
 					"polys": 888,
 					"verts": 453

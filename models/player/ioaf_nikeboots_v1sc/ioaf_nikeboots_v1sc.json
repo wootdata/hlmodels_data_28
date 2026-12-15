@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 16,
+							"texid": 0
+						}, 
+						{
+							"polys": 511,
+							"texid": 1
+						}, 
+						{
+							"polys": 256,
+							"texid": 2
+						}, 
+						{
+							"polys": 120,
+							"texid": 3
+						}, 
+						{
+							"polys": 343,
+							"texid": 4
+						}, 
+						{
+							"polys": 16,
+							"texid": 5
+						}, 
+						{
+							"polys": 470,
+							"texid": 6
+						}, 
+						{
+							"polys": 26,
+							"texid": 7
+						}
+					],
 					"name": "nikeboots",
 					"polys": 1758,
 					"verts": 953
@@ -35,6 +69,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 286,
+							"texid": 8
+						}, 
+						{
+							"polys": 168,
+							"texid": 9
+						}, 
+						{
+							"polys": 140,
+							"texid": 10
+						}, 
+						{
+							"polys": 184,
+							"texid": 11
+						}, 
+						{
+							"polys": 950,
+							"texid": 12
+						}, 
+						{
+							"polys": 80,
+							"texid": 13
+						}
+					],
 					"name": "upper_uniform",
 					"polys": 1808,
 					"verts": 957
@@ -45,6 +105,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 172,
+							"texid": 14
+						}, 
+						{
+							"polys": 260,
+							"texid": 15
+						}, 
+						{
+							"polys": 208,
+							"texid": 16
+						}, 
+						{
+							"polys": 320,
+							"texid": 17
+						}, 
+						{
+							"polys": 1138,
+							"texid": 18
+						}
+					],
 					"name": "low_body",
 					"polys": 2098,
 					"verts": 1250
@@ -55,6 +137,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 755,
+							"texid": 19
+						}, 
+						{
+							"polys": 464,
+							"texid": 20
+						}
+					],
 					"name": "low_body_with_mp7a1",
 					"polys": 1219,
 					"verts": 724
@@ -65,6 +157,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2,
+							"texid": 21
+						}, 
+						{
+							"polys": 10,
+							"texid": 22
+						}, 
+						{
+							"polys": 275,
+							"texid": 23
+						}
+					],
 					"name": "prop_hand_equip_red",
 					"polys": 287,
 					"verts": 168
@@ -75,6 +181,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 44,
+							"texid": 24
+						}
+					],
 					"name": "teammark",
 					"polys": 44,
 					"verts": 28

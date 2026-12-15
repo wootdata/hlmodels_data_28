@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 844,
+							"texid": 0
+						}, 
+						{
+							"polys": 16,
+							"texid": 1
+						}, 
+						{
+							"polys": 52,
+							"texid": 2
+						}, 
+						{
+							"polys": 194,
+							"texid": 3
+						}, 
+						{
+							"polys": 24,
+							"texid": 4
+						}
+					],
 					"name": "guerilla",
 					"polys": 1130,
 					"verts": 602
@@ -35,11 +57,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 44,
+							"texid": 5
+						}
+					],
 					"name": "bomb",
 					"polys": 44,
 					"verts": 24

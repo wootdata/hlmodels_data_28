@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1210,
+							"texid": 0
+						}
+					],
 					"name": "suguru",
 					"polys": 1210,
 					"verts": 618
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 416,
+							"texid": 0
+						}
+					],
 					"name": "suguru_head",
 					"polys": 416,
 					"verts": 216
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 150,
+							"texid": 0
+						}
+					],
 					"name": "suguru_hand",
 					"polys": 150,
 					"verts": 77
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 150,
+							"texid": 0
+						}
+					],
 					"name": "suguru_hand.001",
 					"polys": 150,
 					"verts": 77

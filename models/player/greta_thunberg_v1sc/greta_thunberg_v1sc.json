@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 12,
+							"texid": 0
+						}
+					],
 					"name": "011.SignAttack",
 					"polys": 12,
 					"verts": 8
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 12,
+							"texid": 0
+						}
+					],
 					"name": "010.SignIdle",
 					"polys": 12,
 					"verts": 8
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1792,
+							"texid": 1
+						}
+					],
 					"name": "001.Hands2",
 					"polys": 1792,
 					"verts": 907
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1516,
+							"texid": 2
+						}
+					],
 					"name": "002.Hair",
 					"polys": 1516,
 					"verts": 792
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 846,
+							"texid": 3
+						}
+					],
 					"name": "003.Legs",
 					"polys": 846,
 					"verts": 426
@@ -75,6 +105,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1115,
+							"texid": 4
+						}, 
+						{
+							"polys": 102,
+							"texid": 5
+						}
+					],
 					"name": "004.Head2",
 					"polys": 1217,
 					"verts": 680
@@ -85,6 +125,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1607,
+							"texid": 6
+						}, 
+						{
+							"polys": 27,
+							"texid": 7
+						}
+					],
 					"name": "005.Raincoat2",
 					"polys": 1634,
 					"verts": 816
@@ -95,6 +145,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 496,
+							"texid": 5
+						}
+					],
 					"name": "006.RaincoatButtons",
 					"polys": 496,
 					"verts": 272
@@ -105,6 +161,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 635,
+							"texid": 7
+						}
+					],
 					"name": "007.RaincoatInner",
 					"polys": 635,
 					"verts": 361
@@ -115,6 +177,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1282,
+							"texid": 8
+						}
+					],
 					"name": "008.Boots",
 					"polys": 1282,
 					"verts": 643
@@ -125,6 +193,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 45,
+							"texid": 9
+						}
+					],
 					"name": "009.Misc",
 					"polys": 45,
 					"verts": 32

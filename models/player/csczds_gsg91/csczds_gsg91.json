@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1095,
+							"texid": 0
+						}
+					],
 					"name": "gsg9",
 					"polys": 1095,
 					"verts": 616
@@ -30,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 349,
+							"texid": 1
+						}
+					],
 					"name": "gsg9-head2",
 					"polys": 349,
 					"verts": 196

@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 476,
+							"texid": 0
+						}, 
+						{
+							"polys": 144,
+							"texid": 1
+						}
+					],
 					"name": "natasha",
 					"polys": 620,
 					"verts": 350

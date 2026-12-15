@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 90,
+							"texid": 0
+						}, 
+						{
+							"polys": 506,
+							"texid": 1
+						}, 
+						{
+							"polys": 148,
+							"texid": 2
+						}, 
+						{
+							"polys": 898,
+							"texid": 3
+						}, 
+						{
+							"polys": 32,
+							"texid": 4
+						}, 
+						{
+							"polys": 240,
+							"texid": 5
+						}
+					],
 					"name": "guerilla",
 					"polys": 1914,
 					"verts": 1017

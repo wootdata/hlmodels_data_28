@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 332,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Succubus_2_CM3D2_Fox_Head",
 					"polys": 332,
 					"verts": 175
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1820,
+							"texid": 1
+						}
+					],
 					"name": "Face1",
 					"polys": 1820,
 					"verts": 971
@@ -45,6 +57,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 56,
+							"texid": 2
+						}, 
+						{
+							"polys": 218,
+							"texid": 3
+						}, 
+						{
+							"polys": 556,
+							"texid": 4
+						}, 
+						{
+							"polys": 2,
+							"texid": 5
+						}, 
+						{
+							"polys": 704,
+							"texid": 6
+						}, 
+						{
+							"polys": 704,
+							"texid": 7
+						}
+					],
 					"name": "Face2",
 					"polys": 2240,
 					"verts": 1365
@@ -55,6 +93,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1748,
+							"texid": 8
+						}
+					],
 					"name": "Toon",
 					"polys": 1748,
 					"verts": 926
@@ -65,6 +109,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1130,
+							"texid": 9
+						}
+					],
 					"name": "hair1",
 					"polys": 1130,
 					"verts": 590
@@ -75,6 +125,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1871,
+							"texid": 10
+						}
+					],
 					"name": "hair2a",
 					"polys": 1871,
 					"verts": 1173
@@ -85,6 +141,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3402,
+							"texid": 10
+						}
+					],
 					"name": "hair2b",
 					"polys": 3402,
 					"verts": 1726
@@ -95,6 +157,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2087,
+							"texid": 10
+						}
+					],
 					"name": "hair2c",
 					"polys": 2087,
 					"verts": 1184
@@ -105,6 +173,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2256,
+							"texid": 11
+						}
+					],
 					"name": "hair3a",
 					"polys": 2256,
 					"verts": 1177
@@ -115,6 +189,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2678,
+							"texid": 11
+						}
+					],
 					"name": "hair3b",
 					"polys": 2678,
 					"verts": 1401
@@ -125,6 +205,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 608,
+							"texid": 12
+						}, 
+						{
+							"polys": 1166,
+							"texid": 13
+						}
+					],
 					"name": "cow",
 					"polys": 1774,
 					"verts": 942
@@ -135,6 +225,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1789,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Succubus_2_CM3D2_Fox_Arm",
 					"polys": 1789,
 					"verts": 941
@@ -145,6 +241,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2513,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Succubus_2_CM3D2_Fox_LHand",
 					"polys": 2513,
 					"verts": 1263
@@ -155,6 +257,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2513,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Succubus_2_CM3D2_Fox_RHand",
 					"polys": 2513,
 					"verts": 1263
@@ -165,6 +273,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1410,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Succubus_2_CM3D2_Fox_Boobs",
 					"polys": 1410,
 					"verts": 727
@@ -175,6 +289,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 557,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Succubus_2_CM3D2_Fox_Body3",
 					"polys": 557,
 					"verts": 332
@@ -185,6 +305,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 384,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Succubus_2_CM3D2_Fox_Body2",
 					"polys": 384,
 					"verts": 228
@@ -195,6 +321,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 482,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Succubus_2_CM3D2_Fox_Body1",
 					"polys": 482,
 					"verts": 281
@@ -205,6 +337,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1810,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Succubus_2_CM3D2_Fox_Body0",
 					"polys": 1810,
 					"verts": 991
@@ -215,6 +353,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1716,
+							"texid": 14
+						}
+					],
 					"name": "Glove",
 					"polys": 1716,
 					"verts": 1021
@@ -225,6 +369,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1030,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Succubus_2_CM3D2_Fox_Leg",
 					"polys": 1030,
 					"verts": 546
@@ -235,6 +385,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1720,
+							"texid": 15
+						}
+					],
 					"name": "CM3D2_Succubus_2_S_STK",
 					"polys": 1720,
 					"verts": 916
@@ -245,6 +401,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3455,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Succubus_2_CM3D2_Fox_LFoot",
 					"polys": 3455,
 					"verts": 1735
@@ -255,6 +417,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3455,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Succubus_2_CM3D2_Fox_RFoot",
 					"polys": 3455,
 					"verts": 1735
@@ -265,6 +433,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 648,
+							"texid": 16
+						}
+					],
 					"name": "Choker",
 					"polys": 648,
 					"verts": 338
@@ -275,6 +449,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1012,
+							"texid": 17
+						}, 
+						{
+							"polys": 1424,
+							"texid": 18
+						}
+					],
 					"name": "bikini",
 					"polys": 2436,
 					"verts": 1461
@@ -285,6 +469,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 740,
+							"texid": 19
+						}
+					],
 					"name": "CM3D2_Succubus_2_S_Shoe1",
 					"polys": 740,
 					"verts": 372
@@ -295,6 +485,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 740,
+							"texid": 19
+						}
+					],
 					"name": "CM3D2_Succubus_2_S_Shoe2",
 					"polys": 740,
 					"verts": 372

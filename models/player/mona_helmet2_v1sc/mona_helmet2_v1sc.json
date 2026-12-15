@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 198,
+							"texid": 0
+						}, 
+						{
+							"polys": 876,
+							"texid": 1
+						}, 
+						{
+							"polys": 388,
+							"texid": 2
+						}, 
+						{
+							"polys": 90,
+							"texid": 3
+						}
+					],
 					"name": "mona_helmet_nogoggle",
 					"polys": 1552,
 					"verts": 810

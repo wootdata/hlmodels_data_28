@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1026,
+							"texid": 0
+						}, 
+						{
+							"polys": 1658,
+							"texid": 1
+						}
+					],
 					"name": "HEV_male_torso_reference",
 					"polys": 2684,
 					"verts": 1393
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 804,
+							"texid": 2
+						}
+					],
 					"name": "HEV_male_legs_reference",
 					"polys": 804,
 					"verts": 416
@@ -45,6 +61,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 26,
+							"texid": 3
+						}, 
+						{
+							"polys": 1259,
+							"texid": 4
+						}
+					],
 					"name": "head",
 					"polys": 1285,
 					"verts": 660
@@ -55,6 +81,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 192,
+							"texid": 0
+						}
+					],
 					"name": "spendex",
 					"polys": 192,
 					"verts": 118

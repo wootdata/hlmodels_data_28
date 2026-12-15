@@ -4,6 +4,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 98,
+							"texid": 0
+						}, 
+						{
+							"polys": 518,
+							"texid": 1
+						}
+					],
 					"name": "../dmatch/highcount/Hheva/hheva",
 					"polys": 616,
 					"verts": 329

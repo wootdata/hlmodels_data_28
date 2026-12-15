@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 746,
+							"texid": 0
+						}
+					],
 					"name": "obi10",
 					"polys": 746,
 					"verts": 389

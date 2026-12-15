@@ -20,11 +20,23 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 926,
+							"texid": 0
+						}
+					],
 					"name": "../dmatch/gordon/tick",
 					"polys": 926,
 					"verts": 476
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 926,
+							"texid": 0
+						}
+					],
 					"name": "../dmatch/gordon/tick",
 					"polys": 926,
 					"verts": 476

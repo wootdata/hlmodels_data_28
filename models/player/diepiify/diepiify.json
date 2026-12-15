@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3770,
+							"texid": 0
+						}, 
+						{
+							"polys": 102,
+							"texid": 1
+						}
+					],
 					"name": "HEV_male_torso_reference",
 					"polys": 3872,
 					"verts": 1984
@@ -35,6 +45,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1547,
+							"texid": 2
+						}, 
+						{
+							"polys": 92,
+							"texid": 3
+						}, 
+						{
+							"polys": 785,
+							"texid": 4
+						}, 
+						{
+							"polys": 70,
+							"texid": 1
+						}, 
+						{
+							"polys": 160,
+							"texid": 5
+						}
+					],
 					"name": "HEV_male_legs_reference",
 					"polys": 2654,
 					"verts": 1487
@@ -45,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 400,
+							"texid": 1
+						}
+					],
 					"name": "vo",
 					"polys": 400,
 					"verts": 246
@@ -55,6 +93,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 129,
+							"texid": 6
+						}, 
+						{
+							"polys": 40,
+							"texid": 7
+						}
+					],
 					"name": "piopio",
 					"polys": 169,
 					"verts": 90
@@ -65,6 +113,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1585,
+							"texid": 8
+						}, 
+						{
+							"polys": 40,
+							"texid": 9
+						}
+					],
 					"name": "1",
 					"polys": 1625,
 					"verts": 1475
@@ -75,6 +133,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 766,
+							"texid": 8
+						}, 
+						{
+							"polys": 199,
+							"texid": 9
+						}, 
+						{
+							"polys": 122,
+							"texid": 10
+						}, 
+						{
+							"polys": 1,
+							"texid": 11
+						}, 
+						{
+							"polys": 14,
+							"texid": 12
+						}
+					],
 					"name": "11",
 					"polys": 1102,
 					"verts": 853
@@ -85,6 +165,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2,
+							"texid": 8
+						}, 
+						{
+							"polys": 42,
+							"texid": 9
+						}
+					],
 					"name": "111",
 					"polys": 44,
 					"verts": 41
@@ -95,6 +185,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1605,
+							"texid": 8
+						}, 
+						{
+							"polys": 273,
+							"texid": 9
+						}, 
+						{
+							"polys": 51,
+							"texid": 10
+						}, 
+						{
+							"polys": 5,
+							"texid": 11
+						}, 
+						{
+							"polys": 16,
+							"texid": 12
+						}
+					],
 					"name": "22",
 					"polys": 1950,
 					"verts": 1814
@@ -105,6 +217,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1490,
+							"texid": 8
+						}, 
+						{
+							"polys": 335,
+							"texid": 9
+						}, 
+						{
+							"polys": 89,
+							"texid": 10
+						}, 
+						{
+							"polys": 13,
+							"texid": 12
+						}, 
+						{
+							"polys": 3,
+							"texid": 13
+						}
+					],
 					"name": "33",
 					"polys": 1930,
 					"verts": 1741
@@ -115,6 +249,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 337,
+							"texid": 8
+						}, 
+						{
+							"polys": 178,
+							"texid": 9
+						}, 
+						{
+							"polys": 122,
+							"texid": 10
+						}, 
+						{
+							"polys": 17,
+							"texid": 12
+						}, 
+						{
+							"polys": 3,
+							"texid": 13
+						}
+					],
 					"name": "44",
 					"polys": 657,
 					"verts": 475
@@ -125,6 +281,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2262,
+							"texid": 8
+						}, 
+						{
+							"polys": 60,
+							"texid": 9
+						}
+					],
 					"name": "4",
 					"polys": 2322,
 					"verts": 1909
@@ -135,6 +301,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 30,
+							"texid": 8
+						}, 
+						{
+							"polys": 59,
+							"texid": 9
+						}
+					],
 					"name": "444",
 					"polys": 89,
 					"verts": 74
@@ -145,6 +321,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 236,
+							"texid": 14
+						}
+					],
 					"name": "dp",
 					"polys": 236,
 					"verts": 122

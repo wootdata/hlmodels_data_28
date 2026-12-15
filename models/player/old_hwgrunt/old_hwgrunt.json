@@ -20,6 +20,80 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 143,
+							"texid": 0
+						}, 
+						{
+							"polys": 16,
+							"texid": 1
+						}, 
+						{
+							"polys": 40,
+							"texid": 2
+						}, 
+						{
+							"polys": 17,
+							"texid": 3
+						}, 
+						{
+							"polys": 20,
+							"texid": 4
+						}, 
+						{
+							"polys": 6,
+							"texid": 5
+						}, 
+						{
+							"polys": 100,
+							"texid": 6
+						}, 
+						{
+							"polys": 74,
+							"texid": 7
+						}, 
+						{
+							"polys": 8,
+							"texid": 8
+						}, 
+						{
+							"polys": 4,
+							"texid": 9
+						}, 
+						{
+							"polys": 94,
+							"texid": 10
+						}, 
+						{
+							"polys": 10,
+							"texid": 11
+						}, 
+						{
+							"polys": 15,
+							"texid": 12
+						}, 
+						{
+							"polys": 5,
+							"texid": 13
+						}, 
+						{
+							"polys": 8,
+							"texid": 14
+						}, 
+						{
+							"polys": 20,
+							"texid": 15
+						}, 
+						{
+							"polys": 8,
+							"texid": 16
+						}, 
+						{
+							"polys": 22,
+							"texid": 17
+						}
+					],
 					"name": "hw_player_2",
 					"polys": 610,
 					"verts": 342

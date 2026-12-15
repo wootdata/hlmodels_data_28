@@ -20,6 +20,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 645,
+							"texid": 0
+						}, 
+						{
+							"polys": 811,
+							"texid": 1
+						}, 
+						{
+							"polys": 64,
+							"texid": 2
+						}, 
+						{
+							"polys": 120,
+							"texid": 3
+						}, 
+						{
+							"polys": 352,
+							"texid": 4
+						}
+					],
 					"name": "../Sesshomaru/xdm_sesshomaru_reference_body",
 					"polys": 1992,
 					"verts": 1087
@@ -30,6 +52,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 979,
+							"texid": 2
+						}, 
+						{
+							"polys": 206,
+							"texid": 5
+						}
+					],
 					"name": "../Sesshomaru/xdm_sesshomaru_reference_head",
 					"polys": 1185,
 					"verts": 609
@@ -40,11 +72,22 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 485,
+							"texid": 6
+						}, 
+						{
+							"polys": 88,
+							"texid": 1
+						}
+					],
 					"name": "../Sesshomaru/xdm_sesshomaru_reference_armor",
 					"polys": 573,
 					"verts": 337

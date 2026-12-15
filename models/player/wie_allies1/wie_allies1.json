@@ -20,41 +20,149 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 390,
+							"texid": 0
+						}, 
+						{
+							"polys": 265,
+							"texid": 1
+						}, 
+						{
+							"polys": 140,
+							"texid": 2
+						}
+					],
 					"name": "axis",
 					"polys": 795,
 					"verts": 419
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 389,
+							"texid": 0
+						}, 
+						{
+							"polys": 265,
+							"texid": 1
+						}, 
+						{
+							"polys": 140,
+							"texid": 2
+						}, 
+						{
+							"polys": 324,
+							"texid": 3
+						}
+					],
 					"name": "rucksack",
 					"polys": 1118,
 					"verts": 619
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 389,
+							"texid": 0
+						}, 
+						{
+							"polys": 265,
+							"texid": 1
+						}, 
+						{
+							"polys": 140,
+							"texid": 2
+						}, 
+						{
+							"polys": 324,
+							"texid": 3
+						}, 
+						{
+							"polys": 286,
+							"texid": 4
+						}, 
+						{
+							"polys": 324,
+							"texid": 5
+						}
+					],
 					"name": "falllschirm",
 					"polys": 1728,
 					"verts": 833
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 448,
+							"texid": 2
+						}, 
+						{
+							"polys": 135,
+							"texid": 6
+						}
+					],
 					"name": "dead1",
 					"polys": 583,
 					"verts": 295
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 448,
+							"texid": 2
+						}, 
+						{
+							"polys": 4,
+							"texid": 6
+						}
+					],
 					"name": "dead2",
 					"polys": 452,
 					"verts": 233
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 415,
+							"texid": 2
+						}, 
+						{
+							"polys": 135,
+							"texid": 6
+						}
+					],
 					"name": "dead3",
 					"polys": 550,
 					"verts": 278
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 362,
+							"texid": 2
+						}, 
+						{
+							"polys": 135,
+							"texid": 6
+						}
+					],
 					"name": "dead4",
 					"polys": 497,
 					"verts": 255
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 244,
+							"texid": 2
+						}, 
+						{
+							"polys": 135,
+							"texid": 6
+						}
+					],
 					"name": "dead5",
 					"polys": 379,
 					"verts": 199

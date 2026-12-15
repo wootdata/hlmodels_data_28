@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3336,
+							"texid": 0
+						}
+					],
 					"name": "sm3",
 					"polys": 3336,
 					"verts": 1670

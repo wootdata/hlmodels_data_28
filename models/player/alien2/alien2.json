@@ -20,11 +20,23 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1004,
+							"texid": 0
+						}
+					],
 					"name": "../dmatch/hgrunt/grunt(reference)",
 					"polys": 1004,
 					"verts": 249
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 1004,
+							"texid": 0
+						}
+					],
 					"name": "../dmatch/hgrunt/grunt(reference)",
 					"polys": 1004,
 					"verts": 249

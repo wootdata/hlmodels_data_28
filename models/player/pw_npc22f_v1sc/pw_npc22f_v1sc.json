@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1488,
+							"texid": 0
+						}, 
+						{
+							"polys": 483,
+							"texid": 1
+						}
+					],
 					"name": "npc22f_reference",
 					"polys": 1971,
 					"verts": 992
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 294,
+							"texid": 2
+						}
+					],
 					"name": "npc22f_reference_wings",
 					"polys": 294,
 					"verts": 154

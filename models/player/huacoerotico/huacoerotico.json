@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 478,
+							"texid": 0
+						}, 
+						{
+							"polys": 528,
+							"texid": 1
+						}
+					],
 					"name": "huacobody_mod",
 					"polys": 1006,
 					"verts": 515
@@ -30,6 +40,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 110,
+							"texid": 0
+						}
+					],
 					"name": "huacodick_mod",
 					"polys": 110,
 					"verts": 61

@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 486,
+							"texid": 0
+						}, 
+						{
+							"polys": 148,
+							"texid": 1
+						}, 
+						{
+							"polys": 35,
+							"texid": 2
+						}, 
+						{
+							"polys": 296,
+							"texid": 3
+						}
+					],
 					"name": "seal_ref",
 					"polys": 965,
 					"verts": 499

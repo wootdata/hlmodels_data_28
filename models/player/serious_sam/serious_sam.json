@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 551,
+							"texid": 0
+						}, 
+						{
+							"polys": 526,
+							"texid": 1
+						}, 
+						{
+							"polys": 230,
+							"texid": 2
+						}
+					],
 					"name": "SamUpdate2",
 					"polys": 1307,
 					"verts": 661
@@ -30,6 +44,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 108,
+							"texid": 3
+						}
+					],
 					"name": "glasses",
 					"polys": 108,
 					"verts": 94

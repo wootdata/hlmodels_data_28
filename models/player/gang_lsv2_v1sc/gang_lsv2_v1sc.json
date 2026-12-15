@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1197,
+							"texid": 0
+						}
+					],
 					"name": "lsv2",
 					"polys": 1197,
 					"verts": 616

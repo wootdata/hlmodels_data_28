@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3134,
+							"texid": 0
+						}
+					],
 					"name": "bm_hgrunt_commander_op4_hgrunt_opforf_HECU_Body",
 					"polys": 3134,
 					"verts": 1669
@@ -30,6 +36,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2241,
+							"texid": 1
+						}, 
+						{
+							"polys": 48,
+							"texid": 2
+						}, 
+						{
+							"polys": 330,
+							"texid": 3
+						}
+					],
 					"name": "bm_hgrunt_commander_op4_hgrunt_opforf_HECU_Commander_OPFOR",
 					"polys": 2619,
 					"verts": 892
@@ -40,6 +60,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1140,
+							"texid": 4
+						}
+					],
 					"name": "bm_hgrunt_commander_op4_hgrunt_opforf_HECU_Gloves",
 					"polys": 1140,
 					"verts": 580

@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 478,
+							"texid": 0
+						}
+					],
 					"name": "DM_recruit_reference",
 					"polys": 478,
 					"verts": 247

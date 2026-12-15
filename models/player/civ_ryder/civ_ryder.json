@@ -20,6 +20,56 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 78,
+							"texid": 0
+						}, 
+						{
+							"polys": 22,
+							"texid": 1
+						}, 
+						{
+							"polys": 33,
+							"texid": 2
+						}, 
+						{
+							"polys": 19,
+							"texid": 3
+						}, 
+						{
+							"polys": 32,
+							"texid": 4
+						}, 
+						{
+							"polys": 46,
+							"texid": 5
+						}, 
+						{
+							"polys": 25,
+							"texid": 6
+						}, 
+						{
+							"polys": 22,
+							"texid": 7
+						}, 
+						{
+							"polys": 25,
+							"texid": 8
+						}, 
+						{
+							"polys": 25,
+							"texid": 9
+						}, 
+						{
+							"polys": 436,
+							"texid": 10
+						}, 
+						{
+							"polys": 178,
+							"texid": 11
+						}
+					],
 					"name": "civ_ryder",
 					"polys": 941,
 					"verts": 535

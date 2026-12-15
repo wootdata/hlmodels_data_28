@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2118,
+							"texid": 0
+						}, 
+						{
+							"polys": 172,
+							"texid": 1
+						}, 
+						{
+							"polys": 17,
+							"texid": 2
+						}
+					],
 					"name": "LiandriTrooperFemale",
 					"polys": 2307,
 					"verts": 1334
